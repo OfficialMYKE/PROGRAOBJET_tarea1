@@ -20,5 +20,7 @@ public class Ejercicio1 {
 
         System.out.print("Producto: " +producto + System.lineSeparator()+ "Valor Total: " +valor_final);
         sc.close();
+
+        /*Comentario = Holaaaaaaaaaaa 3/10/26*/
     }
 }
